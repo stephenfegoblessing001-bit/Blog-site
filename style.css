@@ -1,0 +1,128 @@
+body {
+    background-color: rgb(40, 31, 31);
+    color: white;
+    font-family: Arial;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    margin: 10px;
+}
+
+
+
+.button {
+    text-decoration: none;
+    background-color: rgb(227, 21, 21);
+    padding: 10px;
+    color: white;
+}
+
+.container {
+    width: 800px;
+    margin: auto;
+    margin-top: 80px;
+}
+
+.container h1 {
+    font-size: 55px;
+}
+
+.sub-text {
+    color: #ccc;
+    font-size: 32px;
+
+}
+
+.sub-text2 {
+    color: #ccc;
+    font-size: 25px;
+}
+
+.container2 {
+    font-size: 20px;
+}
+.line {
+    border: none;
+    height: 1px;
+    background-color: #555;
+    margin-bottom: 5px 0;
+}
+.active {
+    color: rgb(199, 199, 14);
+}
+
+.container3 {
+    display: flex;
+    justify-content: space-between;
+}
+.boxone {
+    border: 2px solid rgb(75, 75, 5);
+}
+
+.boxtwo {
+    border: 2px solid rgb(75, 75, 5);
+}
+
+
+.boxthree {
+    border: 2px solid rgb(75, 75, 5);
+}
+
+.boxfour {
+    border: 2px solid rgb(75, 75, 5);
+}
+
+
+
+.signup-box {
+  background: linear-gradient(135deg, #5a2d2d, #a04444);
+  padding: 40px;
+  border-radius: 12px;
+  width: 750px;
+  color: white;
+}
+
+
+.signup-box h3 {
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.signup-box form {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.signup-box input {
+  flex: 1;
+  padding: 14px 10px;
+  border: none;
+  border-bottom: 2px solid #ddd;
+  background: transparent;
+  color: white;
+  outline: none;
+  font-size: 14px;
+}
+
+.signup-box button {
+  background-color: #ff5a2c;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 20px;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.signup-box button:hover {
+  background-color: #ff784f;
+}
